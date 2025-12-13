@@ -1,0 +1,19 @@
+
+CUSTOMER SEGMENTATION – STUDY NOTES
+
+1. RFM ANALYSIS
+Recency: How recently a customer purchased
+Frequency: How often a customer purchases
+Monetary: How much a customer spends
+
+2. WHY RFM?
+Simple, interpretable, business-friendly segmentation technique.
+
+3. K-MEANS CLUSTERING
+Unsupervised ML algorithm that groups customers with similar behavior.
+
+4. BUSINESS USAGE
+- Champions → Loyalty programs
+- Loyal → Upsell & cross-sell
+- At Risk → Re-engagement campaigns
+- New → Onboarding offers
