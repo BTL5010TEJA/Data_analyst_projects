@@ -1,0 +1,18 @@
+
+CUSTOMER CHURN PREDICTION – NOTES
+
+1. CHURN
+Customer leaving a service or company.
+
+2. WHY CHURN PREDICTION?
+- Retention is cheaper than acquisition
+- Helps prevent revenue loss
+
+3. RANDOM FOREST
+- Ensemble of decision trees
+- Handles non-linear relationships
+- Reduces overfitting
+
+4. BUSINESS ACTIONS
+- High-risk customers → Offers & retention calls
+- Medium-risk → Engagement programs
