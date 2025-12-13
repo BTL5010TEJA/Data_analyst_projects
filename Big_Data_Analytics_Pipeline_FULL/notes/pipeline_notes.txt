@@ -1,0 +1,22 @@
+
+BIG DATA ANALYTICS PIPELINE – NOTES
+
+1. EVENT DATA
+Fine-grained user activity logs generated continuously.
+
+2. PIPELINE STAGES
+- Ingestion
+- Transformation
+- Aggregation
+- Storage
+- Visualization
+
+3. WHY PIPELINES?
+- Handle large volumes
+- Enable real-time dashboards
+- Support anomaly detection
+
+4. BUSINESS USE
+- User engagement tracking
+- Campaign performance monitoring
+- Product analytics
